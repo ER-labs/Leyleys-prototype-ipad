@@ -1,0 +1,9 @@
+---
+description: Static bilingual site rules for LeyLeyMtl @ Elna
+alwaysApply: true
+---
+
+- Keep the site 100% static (clean HTML, CSS, minimal vanilla JS) with zero backend or database.
+- Always maintain full bilingual FR | EN toggle support (Quebec Bill 96 friendly) with no untranslated strings.
+- Work on only the section requested; never rewrite unrelated sections.
+- Use a warm, bright kosher bistro palette: soft warm stone (#FAF8F5), deep espresso ink (#1C1917), olive-emerald accent (#1F5E4B), and muted sand borders (#E7E2DA). Pair a clean editorial serif heading font with a crisp sans-serif body font.
