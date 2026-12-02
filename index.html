@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LeyLeyMtl @ Elna — Bistro casher</title>
+    <meta
+      name="description"
+      content="Bistro casher MK au Carré Décarie, Côte Saint-Luc. Petit-déjeuner, salades, poke, sandwichs et pâtes. Lundi au jeudi 9 h à 15 h 15, vendredi 9 h à 13 h."
+    />
+    <meta name="theme-color" content="#FAF8F5" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Outfit:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#carte" data-i18n="skip">Aller à la carte</a>
+
+    <header class="top">
+      <div class="wrap top-inner">
+        <div class="lang" role="group" data-i18n-aria="langLabel" aria-label="Langue">
+          <button type="button" data-set-lang="fr" aria-pressed="true">FR</button>
+          <span class="rule" aria-hidden="true">|</span>
+          <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a class="phone" href="tel:+15147361700" data-i18n-aria="phoneAria" aria-label="Appeler LeyLeyMtl">(514) 736-1700</a>
+        <a
+          class="btn"
+          href="https://www.ubereats.com/ca/store/leyleys/ynWqI32lX3aiUNxTTT9cjQ"
+          target="_blank"
+          rel="noopener noreferrer"
+          data-i18n="orderCta"
+          data-i18n-aria="orderCtaAria"
+          aria-label="Commander sur Uber Eats, ouvre un nouvel onglet"
+          >Uber Eats</a
+        >
+      </div>
+    </header>
+
+    <div class="wrap mast">
+      <div class="mast-top">
+        <p class="mark" aria-hidden="true">LL</p>
+        <div>
+          <p class="eyebrow" data-i18n="eyebrow">Bistro casher · Carré Décarie</p>
+          <h1>LeyLeyMtl <em>@ Elna</em></h1>
+          <p class="alias">Leyley's Bistro</p>
+        </div>
+      </div>
+      <nav data-i18n-aria="navLabel" aria-label="Sections">
+        <a href="#carte" data-i18n="navMenu">La carte</a>
+        <a href="#heures" data-i18n="navHours">Heures</a>
+        <a href="#visite" data-i18n="navVisit">Visite</a>
+        <a href="#commander" data-i18n="navOrder">Commander</a>
+      </nav>
+    </div>
+
+    <main>
+      <section class="wrap hero">
+        <div>
+          <p class="kicker eyebrow" data-i18n="kicker">Certifié casher MK — produits laitiers, parve et poisson</p>
+          <p class="lede" data-i18n="lede">
+            Leyley's Bistro, au Carré Décarie chez Elna Medical. Le petit-déjeuner se sert jusqu'à 11 h, et la salle reste ouverte l'après-midi.
+          </p>
+          <a
+            class="cert"
+            href="https://mk.ca/dining-kosher/leyleys-bistro-in-decarie-square/"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-i18n="cert"
+            data-i18n-aria="certAria"
+            aria-label="Certificat casher MK, ouvre un nouvel onglet"
+            >Voir le certificat MK</a
+          >
+          <ul class="facts">
+            <li data-i18n="factBreakfast">Petit-déjeuner 9 h – 11 h</li>
+            <li data-i18n="factKosher">MK · laitier, parve et poisson</li>
+            <li data-i18n="factRoom">40 places · foyer</li>
+            <li data-i18n="factUber">Uber Eats 4.8★</li>
+          </ul>
+        </div>
+        <aside class="feature">
+          <p class="feature-kicker" data-i18n="liked">Le plus aimé</p>
+          <p class="feature-name">Avo Toast</p>
+          <p class="feature-price">$18.95</p>
+        </aside>
+      </section>
+
+      <section class="wrap menu" id="carte">
+        <div class="menu-head">
+          <h2 data-i18n="menuTitle">La carte</h2>
+          <p class="menu-intro" data-i18n="menuIntro">Les plats en vedette, et leur prix.</p>
+        </div>
+        <div class="menu-grid">
+          <article class="cat">
+            <h3><span data-i18n="catBreakfast">Petit-déjeuner</span></h3>
+            <p class="note" data-i18n="breakfastNote">Servi de 9 h à 11 h</p>
+            <ul class="items">
+              <li class="item">
+                <span class="name">Avo Toast</span>
+                <span class="price">$18.95</span>
+                <span class="badge" data-i18n="badge.liked">Le plus aimé</span>
+              </li>
+              <li class="item">
+                <span class="name">B-Fast Wrap</span>
+                <span class="price">$15.95</span>
+                <span class="badge" data-i18n="badge.popular">Populaire</span>
+              </li>
+              <li class="item">
+                <span class="name">Pancakes</span>
+                <span class="price">$14.95</span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="cat">
+            <h3>
+              <span data-i18n="catSalads">Salades signatures</span>
+              <span class="range">$26.95–$28.95</span>
+            </h3>
+            <ul class="names">
+              <li>Ley's Fave</li>
+              <li data-i18n="dish.thai">Thon thaï</li>
+              <li>Asia-Tika</li>
+              <li>Tex Mex</li>
+              <li>Green Dream</li>
+              <li>Sea-Sar</li>
+              <li>Fattoush</li>
+            </ul>
+          </article>
+
+          <article class="cat">
+            <h3><span data-i18n="catPoke">Ley's Poke</span></h3>
+            <ul class="items">
+              <li class="item">
+                <span class="name">Ley's Poke</span>
+                <span class="price">$27.00</span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="cat">
+            <h3>
+              <span data-i18n="catSand">Sandwichs et focaccia</span>
+              <span class="range">$16.95–$26.95</span>
+            </h3>
+            <ul class="names">
+              <li>Tunis</li>
+              <li>Caprese</li>
+              <li data-i18n="dish.sabih">Pita sabih</li>
+              <li data-i18n="dish.mushroom">Melt aux champignons</li>
+              <li>Focaccia La Tune</li>
+              <li>Focaccia Guacin</li>
+            </ul>
+          </article>
+
+          <article class="cat">
+            <h3><span data-i18n="catPasta">Pâtes et tapas</span></h3>
+            <ul class="items">
+              <li class="item">
+                <span class="name" data-i18n="dish.penne">Penne à la vodka</span>
+                <span class="price">$26.95</span>
+              </li>
+              <li class="item">
+                <span class="name" data-i18n="dish.salmon">Fettuccini Alfredo au saumon</span>
+                <span class="price">$26.95</span>
+              </li>
+              <li class="item">
+                <span class="name" data-i18n="dish.rolls">Rouleaux asiatiques</span>
+                <span class="price">$21.95</span>
+                <span class="badge" data-i18n="badge.popular">Populaire</span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="cat">
+            <h3><span data-i18n="catBowls">Smoothies, açaí et muffins</span></h3>
+            <ul class="items">
+              <li class="item">
+                <span class="name">Smoothies</span>
+              </li>
+              <li class="item">
+                <span class="name" data-i18n="dish.acai">Bol açaí</span>
+                <span class="price">$23.95</span>
+              </li>
+              <li class="item">
+                <span class="name">Muffins</span>
+                <span class="price">$5.95</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="wrap info">
+        <div class="block" id="heures">
+          <h2 data-i18n="hoursTitle">Heures</h2>
+          <ul class="hours">
+            <li>
+              <span data-i18n="hoursMh">Lundi – jeudi</span>
+              <span data-i18n="hoursMhTime">9 h – 15 h 15</span>
+            </li>
+            <li>
+              <span data-i18n="hoursFri">Vendredi</span>
+              <span data-i18n="hoursFriTime">9 h – 13 h</span>
+            </li>
+            <li>
+              <span data-i18n="hoursSs">Samedi – dimanche</span>
+              <span data-i18n="hoursSsTime">Fermé</span>
+            </li>
+            <li>
+              <span data-i18n="hoursBk">Petit-déjeuner</span>
+              <span data-i18n="hoursBkTime">9 h – 11 h</span>
+            </li>
+          </ul>
+        </div>
+        <div class="block" id="visite">
+          <h2 data-i18n="visitTitle">Visite</h2>
+          <p class="place" data-i18n="visitPlace">Carré Décarie · Elna Medical</p>
+          <p class="address" data-i18n="visitAddress">6900 Bd Décarie, bureau M240, Côte Saint-Luc, QC H3X 2T5</p>
+          <ul class="amenity-list">
+            <li data-i18n="amenityPark">Stationnement gratuit</li>
+            <li data-i18n="amenityAccess">Accessible en fauteuil roulant</li>
+            <li data-i18n="amenityFire">Sièges près du foyer</li>
+            <li data-i18n="amenityWifi">Wi-Fi gratuit</li>
+          </ul>
+          <a
+            class="directions"
+            href="https://www.google.com/maps/search/?api=1&amp;query=6900+Bd+D%C3%A9carie+Suite+M240+C%C3%B4te+Saint-Luc+QC+H3X+2T5"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-i18n="directions"
+            data-i18n-aria="directionsAria"
+            aria-label="Itinéraire vers le bistro, ouvre un nouvel onglet"
+            >Itinéraire</a
+          >
+        </div>
+      </section>
+
+      <section class="order" id="commander">
+        <div class="wrap order-inner">
+          <div>
+            <h2 data-i18n="orderTitle">Commander</h2>
+            <p data-i18n="orderLead">
+              La salle compte 40 places, et la maison prend aussi les événements et le traiteur. Pour emporter, Uber Eats est à 4.8★ sur plus de 230 évaluations.
+            </p>
+            <a
+              class="btn"
+              href="https://www.ubereats.com/ca/store/leyleys/ynWqI32lX3aiUNxTTT9cjQ"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-i18n="orderBtn"
+              data-i18n-aria="orderCtaAria"
+              aria-label="Commander sur Uber Eats, ouvre un nouvel onglet"
+              >Commander sur Uber Eats</a
+            >
+          </div>
+          <ul class="stats">
+            <li data-i18n="uberStat">Uber Eats 4.8★ · plus de 230 évaluations</li>
+            <li data-i18n="googleStat">Google 4.2★ · 80 avis</li>
+            <li data-i18n="roomStat">40 places · événements et traiteur</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap foot">
+        <div>
+          <p class="foot-name">LeyLeyMtl @ Elna</p>
+          <p class="alias">Leyley's Bistro</p>
+          <p data-i18n="footerKosher">Certifié casher MK — produits laitiers, parve et poisson.</p>
+        </div>
+        <div>
+          <p><a href="tel:+15147361700">(514) 736-1700</a></p>
+          <p data-i18n="visitAddress">6900 Bd Décarie, bureau M240, Côte Saint-Luc, QC H3X 2T5</p>
+          <p data-i18n="footerHours">Lun–jeu 9 h – 15 h 15 · Ven 9 h – 13 h · Sam–dim fermé</p>
+          <p>
+            <a
+              href="https://mk.ca/dining-kosher/leyleys-bistro-in-decarie-square/"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-i18n="cert"
+              data-i18n-aria="certAria"
+              aria-label="Certificat casher MK, ouvre un nouvel onglet"
+              >Voir le certificat MK</a
+            >
+          </p>
+        </div>
+        <div class="lang" role="group" data-i18n-aria="langLabel" aria-label="Langue">
+          <button type="button" data-set-lang="fr" aria-pressed="true">FR</button>
+          <span class="rule" aria-hidden="true">|</span>
+          <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/site.js"></script>
+  </body>
+</html>
